@@ -8,7 +8,7 @@ Full-stack web development and practical software engineering through hands-on p
 - **Backend:** C#, .NET Web API
 - **Frontend:** Angular, TypeScript, HTML, CSS
 - **Databases:** SQL Server, SQLite
-- **Other:** C++ (Arduino/ESP8266), JavaScript, Git
+- **Other:** C++ (Arduino/ESP32), JavaScript, Git
 - **Concepts:** REST APIs, CQRS 
 
 ## Projects
