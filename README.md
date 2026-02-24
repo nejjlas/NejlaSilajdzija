@@ -17,7 +17,7 @@ Full-stack web development and practical software engineering through hands-on p
 Full-stack web app built with **.NET Web API**, **Angular**, and **SQL Server**.  
 Currently working on API design, CRUD features, and clean architecture practices.
 
-### Smart Medication Adherence & Wellbeing Companion (IoT)
-IoT reminder system using **ESP8266 (C++)**, **OLED**, **button**, **buzzer**, **PIR**, and **LDR**.  
-Data is sent via HTTP to a **C# backend**, stored in **SQL**, and shown in an **React** dashboard.  
+### CareLink (IoT)
+IoT reminder system using **ESP32 (C++)**, **OLED**, **button**, **buzzer** and **PIR**.  
+Data is sent via HTTP to a **C# backend**, stored in **SQL**, and shown in an **Angular** dashboard.  
 Includes explainable, rule-based analytics (average delay, missed-dose rate, risk flags).
